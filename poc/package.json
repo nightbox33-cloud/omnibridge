@@ -1,0 +1,17 @@
+{
+  "name": "omnibridge-poc",
+  "private": true,
+  "description": "Local (no fork, no RPC) PoCs for the OmniBridge audit findings",
+  "scripts": {
+    "compile": "node compile.js",
+    "poc1:prefix": "node poc1.js prefix",
+    "poc1:current": "node poc1.js current",
+    "poc2": "node poc2.js"
+  },
+  "dependencies": {
+    "@openzeppelin/contracts": "3.2.2-solc-0.7",
+    "ganache": "7.9.2",
+    "solc": "0.7.5",
+    "web3": "1.3.1"
+  }
+}
